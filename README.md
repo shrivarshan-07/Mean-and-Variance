@@ -49,8 +49,8 @@ It shows the distance of a random variable from its mean. It is calcualted as
 
 # Program :
 ```
-#Developed by: Rithika K
-#Register No : 212225040343
+#Developed by: Shrivarshan P G
+#Register No : 212225204146
 
 import numpy as np
 L=[int(i) for i in input().split()]
